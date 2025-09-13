@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "selvaraj-shanmugam",
+          "appId": "1:769270244379:android:a16c697931a64426cb84be",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "selvaraj-shanmugam",
+          "configurations": {
+            "android": "1:769270244379:android:a16c697931a64426cb84be",
+            "ios": "1:769270244379:ios:6489a3473973758bcb84be",
+            "web": "1:769270244379:web:d6039e9f237a8d50cb84be"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

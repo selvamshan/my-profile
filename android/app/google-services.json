@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769270244379",
+    "project_id": "selvaraj-shanmugam",
+    "storage_bucket": "selvaraj-shanmugam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769270244379:android:a16c697931a64426cb84be",
+        "android_client_info": {
+          "package_name": "com.selvamshan.selvaraj_shanmugam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw8ZZUNz0EqnXRF2otuv1UvU9hLyT2ttI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
